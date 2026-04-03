@@ -1,0 +1,19 @@
+.root {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  list-style: none;
+  margin-bottom: 0.75rem;
+  padding: 1rem;
+}
+
+.name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0 0 0.35rem 0;
+}
+
+.meta {
+  color: #4b5563;
+  margin: 0;
+}
